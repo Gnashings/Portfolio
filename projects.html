@@ -5,23 +5,28 @@
     <link rel="stylesheet" type="text/css" href="CSS/main.css">
     <link rel="stylesheet" type="text/css" href="CSS/projects.css">
     <link rel="stylesheet" type="text/css" href="CSS/cards.css">
-    <link rel="icon" href="">
-    <meta property="og:image" content="">
-    <meta property="og:image:secure_url" content="">
-    <meta property="og:title" content="">
-    <meta property="og:description" content="">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Nash Roy</title>
+    <meta name="description" content="Explore Nash Roy's games, gameplay systems and technical art projects.">
+    <meta property="og:title" content="Projects | Nash Roy">
+    <meta property="og:description" content="Explore Nash Roy's games, gameplay systems and technical art projects.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script src="Scripts/navigation.js"></script>
+    <meta property="og:site_name" content="Gnashings">
 
 </head>
 
 <body>
     <!--Navigation-->
-    <div id="navigation"></div>
+    <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-button" href="/index.html">Home</a>
+        <a class="nav-button" href="/about.html">About</a>
+        <a class="nav-button" href="/projects.html" aria-current="page">Projects</a>
+        <a class="nav-button" href="/skills.html">Skills</a>
+        <a class="nav-button" href="/contact.html">Contact</a>
+    </nav>
     <div id="banner">
-        <span class="banner-text">Portfolio</span>
+        <h1 class="banner-text">Portfolio</h1>
     </div>
 
     <!--Main-->
@@ -37,19 +42,18 @@
             <!--card 1-->
             <div class="flex-card-main-child">
                 <div class="flex-card-container">
-                    <div class="flex-card-item" style="background-image: url(/Assets/AHS-Pass1.png)">
-                        <!--<img class="card-img" src="Assets/tankgame.png" />-->
-                        <img class='flex-card-item:nth-child(1)'>
+                    <div class="flex-card-item">
+                        <img class="card-img" src="Assets/AHS-Pass3.png" alt="Final stylized shader rendering">
                     </div>
                     <div class="flex-card-item">
-                        <h3>A Hellish Shader!</h3>
+                        <h2>A Hellish Shader!</h2>
                         <p>
                             Inspired by the Hellboy comic books.
                         </p>
                     </div>
                     <div class="flex-card-item">
                         <a class="card-button" href="/Portfolios/pHBShader.html">
-                            read more
+                            Read shader case study
                         </a>
                     </div>
                 </div>
@@ -66,7 +70,7 @@
 
                 <div class="flex-proj-container">
                     <div class="flex-proj-item">
-                        <img class="proj-img" src="Assets/Gallus_title.png" />
+                        <img class="proj-img" src="Assets/Gallus_title.png" alt="Gallus title artwork" />
                     </div>
                     <div class="flex-proj-item">
                         <h2>Gallus</h2>
@@ -74,16 +78,14 @@
                         <p>
                             First solo game made in Unreal Engine 5. Gallus is an arena shooter with a single weapon
                             that revs
-                            up like a chain saw.
+                            up like a chainsaw.
                         </p>
                     </div>
                     <div class="flex-proj-item">
                         <a class="proj-button" href="https://gnashings.itch.io/gallus">
                             itch.io
                         </a>
-                        <a class="proj-button" href="https://github.com/Gnashings/ShootyMcShootyGame">
-                            github
-                        </a>
+
                     </div>
                 </div>
 
@@ -93,13 +95,13 @@
 
                 <div class="flex-proj-container">
                     <div class="flex-proj-item">
-                        <img class="proj-img" src="Assets/tankgame.png" />
+                        <img class="proj-img" src="Assets/tankgame.png" alt="BOOM project artwork" />
                     </div>
                     <div class="flex-proj-item">
                         <h2>BOOM</h2>
                         <p>Play as a tank and blow stuff up!</p>
                         <p>
-                            This project made HEAVY use of scriptable objects within unity. From the explosions to
+                            This project made HEAVY use of scriptable objects within Unity. From the explosions to
                             the abilities of the tank itself. First project I made that utilized object pooling as well,
                             useful when you have like 20 shots flying across the screen.
                         </p>
@@ -109,7 +111,7 @@
                             itch.io
                         </a>
                         <a class="proj-button" href="https://github.com/Gnashings/TankGame">
-                            github
+                            GitHub
                         </a>
                     </div>
                 </div>
@@ -119,13 +121,13 @@
             <div class="flex-proj-main-child">
                 <div class="flex-proj-container">
                     <div class="flex-proj-item">
-                        <img class="proj-img" src="Assets/GGrove.png" />
+                        <img class="proj-img" src="Assets/GGrove.png" alt="Ghastly Grove project artwork" />
                     </div>
                     <div class="flex-proj-item">
                         <h2>Ghastly Grove</h2>
                         <p>
                             This game is rather simple, you just need to race to the
-                            far-side of the level before Larry the Ghost finds you.
+                            far side of the level before Larry the Ghost finds you.
                         </p>
                         <p>
                             Larry stares you down before chasing,
@@ -134,11 +136,8 @@
                         </p>
                     </div>
                     <div class="flex-proj-item">
-                        <a class="proj-button" href="https://gnashings.itch.io/boom">
-                            itch.io
-                        </a>
-                        <a class="proj-button" href="https://github.com/Gnashings/TankGame">
-                            github
+                        <a class="proj-button" href="https://github.com/Gnashings/GhastlyGrove">
+                            GitHub
                         </a>
                     </div>
                 </div>
@@ -147,23 +146,18 @@
             <div class="flex-proj-main-child">
                 <div class="flex-proj-container">
                     <div class="flex-proj-item">
-                        <img class="proj-img" src="Assets/HASTE.png" />
+                        <img class="proj-img" src="Assets/HASTE.png" alt="PROJECT-H4S73 project artwork" />
                     </div>
                     <div class="flex-proj-item">
                         <h2>PROJECT-H4S73</h2>
                         <p>
-                            This is probably the most mechanically diverse game I had ever programmed.
+                            This was one of the most mechanically diverse games I had programmed.
                             The game features the ability to slow down time, "shifting" between dimensions,
                             semi-random level layouts. Each level had a different gimmick as well!
                         </p>
                     </div>
                     <div class="flex-proj-item">
-                        <a class="proj-button" href="https://gnashings.itch.io/boom">
-                            itch.io
-                        </a>
-                        <a class="proj-button" href="https://github.com/Gnashings/TankGame">
-                            github
-                        </a>
+                        <span>Public links unavailable</span>
                     </div>
                 </div>
             </div>
