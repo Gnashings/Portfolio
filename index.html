@@ -3,22 +3,27 @@
 
 <head>
     <link rel="stylesheet" type="text/css" href="CSS/main.css">
-    <link rel="icon" href="">
-    <meta property="og:image" content="">
-    <meta property="og:image:secure_url" content="">
-    <meta property="og:title" content="">
-    <meta property="og:description" content="">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Nash Roy | Gnashings</title>
+    <meta name="description" content="Portfolio of Nash Roy, featuring gameplay systems, software projects and technical art.">
+    <meta property="og:title" content="Nash Roy | Gnashings">
+    <meta property="og:description" content="Portfolio of Nash Roy, featuring gameplay systems, software projects and technical art.">
     <meta property="og:type" content="website">
-    <meta property="og:site_name" content="">
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-    <script src="Scripts/navigation.js"></script>
-    <script src="Scripts/dropdown.js"></script>
+    <meta property="og:site_name" content="Gnashings">
+    <script src="Scripts/dropdown.js" defer></script>
 </head>
 
 <body>
-    <div id="navigation"></div>
+    <nav class="nav-bar" aria-label="Main navigation">
+        <a class="nav-button" href="/index.html" aria-current="page">Home</a>
+        <a class="nav-button" href="/about.html">About</a>
+        <a class="nav-button" href="/projects.html">Projects</a>
+        <a class="nav-button" href="/skills.html">Skills</a>
+        <a class="nav-button" href="/contact.html">Contact</a>
+    </nav>
     <div id="banner">
-        <span class="banner-text">Nash Roy</span>
+        <h1 class="banner-text">Nash Roy</h1>
     </div>
     <main>
 
@@ -28,61 +33,51 @@
 
         <div id="main-content">
             <div id="main-content-text">
-                <h2>Currently working on...</h2>
+                <h2>Featured project</h2>
                 <p>
                     <span style="font-style: italic;">Gallus</span>
-                    A little shooter of mine! Check it out in my projects!
-                </p>
-                <p>
-                    last updated: 06/17/2024
+                    A little shooter of mine! Check it out in my <a href="/projects.html">projects</a>.
                 </p>
             </div>
             <!--Alchemist's Ascension Quests-->
-            <button type="button" class="collapsible">
-                <i class="arrow down"></i> <span style="text-decoration: underline;">Alchemist's Ascension:</span>
+            <button type="button" class="collapsible" id="article-toggle-1" aria-expanded="false" aria-controls="article-1">
+                <i class="arrow down" aria-hidden="true"></i> <span style="text-decoration: underline;">Alchemist's Ascension:</span>
                 Creating Quests.
             </button>
-            <div class="collapsible-content">
-                <div id="blog-content-text">
+            <div class="collapsible-content" id="article-1" aria-labelledby="article-toggle-1" hidden>
+                <div class="blog-content-text">
                     <h2>Creating Quests</h2>
                     <p>
                         For <span style="font-style: italic;">Alchemist's Ascension</span>
-                        Worked with the other programmers on my team to bring our questing
-                        system to life. I had written out and UML'd the designs that we programmed,
-                        down here is us showcasing the dialogue for each stage, which we set up with enums.
+                        I worked with the other programmers on my team to bring our questing
+                        system to life. I wrote and diagrammed the designs we programmed. Below is a demonstration of the dialogue for each stage, which we set up with enums.
                     </p>
                     <p>
-                        We made heavy use of Primary Data Assets, Structs, and Data Tables here to work on what
-                        we have so bar.
+                        We made heavy use of Primary Data Assets, Structs, and Data Tables here to work on the questing system.
                     </p>
-                    <img class="proj-img" src="Assets/unknown_2022.11.18-20.58_1.gif" />
-                    <p>
-                        More to come soon!
-                    </p>
+                    <img class="proj-img" src="Assets/unknown_2022.11.18-20.58_1.gif" alt="Demonstration of quest dialogue in Alchemist's Ascension" />
                 </div>
             </div>
             <!--Boom Object Pooling-->
-            <button type="button" class="collapsible">
-                <i class="arrow down"></i> <span style="text-decoration: underline;">BOOM:</span>
+            <button type="button" class="collapsible" id="article-toggle-2" aria-expanded="false" aria-controls="article-2">
+                <i class="arrow down" aria-hidden="true"></i> <span style="text-decoration: underline;">BOOM:</span>
                 Optimizing With Object Pooling
             </button>
-            <div class="collapsible-content">
-                <div id="blog-content-text">
+            <div class="collapsible-content" id="article-2" aria-labelledby="article-toggle-2" hidden>
+                <div class="blog-content-text">
                     <h2>Optimizing With Object Pooling</h2>
                     <p>
                         <span style="font-style: italic;">Boom</span>
-                        is a game where you control a tank, and fire at turrets and armored cars. So naturally it needed
-                        there are a ton of explosions, bullets on the screen, and particle effects. For this project, I
+                        is a game where you control a tank, and fire at turrets and armored cars. Naturally, it needed a lot of explosions, bullets on the screen, and particle effects. For this project, I
                         wanted to really try to learn object pooling to save a little performance in the game.
                     </p>
-                    <img class="proj-img" src="Assets/ObjectPool1.png" />
+                    <img class="proj-img" src="Assets/ObjectPool1.png" alt="Projectile pool initialization code" />
                     <p>
-                        Object pooling is an optimization technique, where use reusable objects instead
-                        of constantly instantiating the object. So we use it here for projectiles in our game,
-                        but we have to set up these objects, so here we grab each one, set it's attributes,
+                        Object pooling is an optimization technique, where we reuse objects instead of constantly instantiating them. So we use it here for projectiles in our game,
+                        but we have to set up these objects, so here we grab each one, set its attributes,
                         and set it up in the queue.
                     </p>
-                    <img class="proj-img" src="Assets/ObjectPool2.png" />
+                    <img class="proj-img" src="Assets/ObjectPool2.png" alt="Code for retrieving and activating a pooled projectile" />
                     <p>
                         Here we actually pop the queued object, set it active, then rotate to the proper position.
                         Pretty easy stuff, but you just have to be mindful about stopping motion before the bullet
@@ -91,12 +86,12 @@
                 </div>
             </div>
             <!--Boom Scriptable Objects-->
-            <button type="button" class="collapsible">
-                <i class="arrow down"></i> <span style="text-decoration: underline;">BOOM:</span>
+            <button type="button" class="collapsible" id="article-toggle-3" aria-expanded="false" aria-controls="article-3">
+                <i class="arrow down" aria-hidden="true"></i> <span style="text-decoration: underline;">BOOM:</span>
                 Building Explosions With Scriptable Objects
             </button>
-            <div class="collapsible-content">
-                <div id="blog-content-text">
+            <div class="collapsible-content" id="article-3" aria-labelledby="article-toggle-3" hidden>
+                <div class="blog-content-text">
                     <h2>Building Explosions with Scriptable Objects</h2>
                     <p>
                         <span style="font-style: italic;">Boom</span>
@@ -107,22 +102,22 @@
                         Since every explosion needed to have different parameters, I wanted to ensure my designers had
                         access to everything from radius to force to VFX.
                     </p>
-                    <img class="proj-img" src="Assets/ExplosionSO.png" />
+                    <img class="proj-img" src="Assets/ExplosionSO.png" alt="ScriptableObject definition for explosion settings" />
                     <p>
                         The first thing was to create the scriptable object.
                         I ensured all the tooltips here actually showed some useful
-                        information for my designers, just in a parameter wasn't clear.
-                        Now all designers had to do was right click, create a new Scriptable Object,
+                        information for my designers, in case a parameter wasn't clear.
+                        Now all designers had to do was right-click, create a new Scriptable Object,
                         then apply it to the explosion script.
                     </p>
-                    <img class="proj-img" src="Assets/ExplosionEC.png" />
+                    <img class="proj-img" src="Assets/ExplosionEC.png" alt="Explosion component code" />
                     <p>
                         And behind the scenes, I just handled the variables, pretty
                         standard stuff here, grabbing all GameObjects and placing them
-                        into a foreach loop helped a lot with organizing what to do with
+                        into a <code>foreach</code> loop helped a lot with organizing what to do with
                         each individual GameObject affected by explosions.
                     </p>
-                    <img class="proj-img" src="Assets/ExplosionDT.png" />
+                    <img class="proj-img" src="Assets/ExplosionDT.png" alt="Explosion processing code" />
                 </div>
             </div>
         </div>
