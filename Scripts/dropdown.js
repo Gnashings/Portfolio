@@ -1,16 +1,15 @@
-$(function () {
-    var coll = document.getElementsByClassName("collapsible");
-    var i;
-
-    for (i = 0; i < coll.length; i++) {
-        coll[i].addEventListener("click", function () {
-            this.classList.toggle("active");
-            var content = this.nextElementSibling;
-            if (content.style.maxHeight) {
-                content.style.maxHeight = null;
-            } else {
-                content.style.maxHeight = content.scrollHeight + "px";
-            }
-        });
-    }
+document.querySelectorAll(".collapsible").forEach(button => {
+    const content = document.getElementById(button.getAttribute("aria-controls"));
+    if (!content) return;
+    button.addEventListener("click", () => {
+        const expanded = button.getAttribute("aria-expanded") === "true";
+        button.setAttribute("aria-expanded", String(!expanded));
+        button.classList.toggle("active", !expanded);
+        content.hidden = expanded;
+        const arrow = button.querySelector(".arrow");
+        if (arrow) {
+            arrow.classList.toggle("down", expanded);
+            arrow.classList.toggle("up", !expanded);
+        }
+    });
 });
