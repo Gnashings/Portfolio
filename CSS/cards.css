@@ -141,3 +141,9 @@ h2 {
 
     .flex-card-item:nth-child(3) {}
 }
+
+@media (max-width: 1024px) {
+    .flex-card-main-container { padding: 0 1rem; }
+    .flex-card-main-child { width: min(400px, 100%); font-size: 1rem; box-sizing: border-box; }
+}
+.card-img { display: block; width: 100%; height: auto; }
