@@ -70,3 +70,9 @@ h3 {
 
 
 }
+
+@media (max-width: 1024px) {
+    .skills-container { width: min(45em, calc(100% - 2rem)); box-sizing: border-box; }
+    .skills-column { width: calc(100% - 18px); box-sizing: border-box; }
+    .skills-list, .skills-column > h3 { font-size: 1rem; overflow-wrap: break-word; }
+}
