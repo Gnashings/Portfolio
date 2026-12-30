@@ -19,7 +19,7 @@
     margin: 2rem 3rem 3rem 3rem;
 }
 
-#blog-content-text {
+.blog-content-text {
     border-radius: 0px 0px 10px 10px;
     background-color: LightSalmon;
     padding: 1rem 3rem 2rem 3rem;
@@ -103,6 +103,8 @@
 }
 
 .banner-text {
+    margin: 0;
+    font-weight: normal;
     display: table-cell;
     vertical-align: middle;
     text-align: center;
@@ -131,7 +133,6 @@
 
     border: none;
     text-align: left;
-    outline: none;
     font-size: 1em;
     color: white;
     text-decoration: none;
@@ -150,8 +151,6 @@
 
 .collapsible-content {
     overflow: hidden;
-    max-height: 0;
-    transition: max-height 0.2s ease-out;
 }
 
 .proj-img {
@@ -246,3 +245,19 @@ main {
         font-size: 1.2rem;
     }
 }
+
+/* Keep the existing desktop design; prevent overflow on narrow screens. */
+@media (max-width: 1024px) {
+    #main-content { width: min(900px, calc(100% - 2rem)); box-sizing: border-box; }
+    #content { width: auto; padding: 0 1rem; box-sizing: border-box; }
+    .nav-bar { flex-wrap: wrap; gap: .75rem; box-sizing: border-box; }
+    .nav-button { min-width: 0; font-size: 1.25rem; }
+    .banner-text { font-size: clamp(2rem, 3.5vw, 3.5rem); }
+}
+@media (max-width: 600px) {
+    #main-content-text, .blog-content-text { margin-left: 1rem; margin-right: 1rem; padding: 1rem; overflow-wrap: break-word; }
+    #main-content-text, #content > p { font-size: 1rem; }
+    #banner { height: 9rem; }
+    .banner-text { line-height: 1.25; }
+}
+.collapsible:focus-visible, a:focus-visible { outline: 3px solid black; outline-offset: 3px; }
