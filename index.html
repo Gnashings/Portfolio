@@ -6,9 +6,9 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Nash Roy | Gnashings</title>
-    <meta name="description" content="Portfolio of Nash Roy, featuring gameplay systems, software projects and technical art.">
+    <meta name="description" content="Portfolio of Nash Roy, software developer and game programmer, featuring graph-based dungeon generation and stylized graphics programming.">
     <meta property="og:title" content="Nash Roy | Gnashings">
-    <meta property="og:description" content="Portfolio of Nash Roy, featuring gameplay systems, software projects and technical art.">
+    <meta property="og:description" content="Portfolio of Nash Roy, software developer and game programmer, featuring graph-based dungeon generation and stylized graphics programming.">
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Gnashings">
     <script src="Scripts/dropdown.js" defer></script>
@@ -28,16 +28,35 @@
     <main>
 
         <div id="content">
-            <p>game programmer and technical artist</p>
+            <p>Software Developer &amp; Game Programmer</p>
         </div>
 
         <div id="main-content">
             <div id="main-content-text">
-                <h2>Featured project</h2>
-                <p>
-                    <span style="font-style: italic;">Gallus</span>
-                    A little shooter of mine! Check it out in my <a href="/projects.html">projects</a>.
-                </p>
+                <p>I enjoy building systems that solve problems, whether through algorithms, reusable software architecture, developer-facing tools, or graphics programming.</p>
+                <p>My interests lie in the intersection of software engineering, game development, and technical art.</p>
+
+                <section aria-labelledby="selected-work">
+                    <h2 id="selected-work">Selected Work</h2>
+
+                    <article>
+                        <h3>DungeonGenerator2</h3>
+                        <p>A procedural dungeon generation system built in C# and Unity, refining an earlier generator. It combines Prim's minimum spanning tree algorithm, breadth-first search, and configurable room placement rules to create interconnected environments.</p>
+                        <p>Measuring graph depth from the starting room lets me assign the exit to one of the deepest rooms and prioritize interesting encounters and rewards deeper into the dungeon, rather than placing them indiscriminately.</p>
+                        <p><strong>Technical focus:</strong> C#, Unity, graph algorithms, procedural generation.</p>
+                        <p><a href="https://github.com/Gnashings/DungeonGenerator2">View DungeonGenerator2 on GitHub</a></p>
+                    </article>
+
+                    <article>
+                        <h3>A Hellish Shader</h3>
+                        <p>A custom stylized shader inspired by the bold shadows and linework of comic book illustration. An exploration of lighting models, Fresnel effects, and screen-space outline techniques.</p>
+                        <p><strong>Technical focus:</strong> HLSL, Unity, graphics programming.</p>
+                        <p><a href="/Portfolios/pHBShader.html">Read the shader case study</a></p>
+                    </article>
+                </section>
+
+                <p><a href="/projects.html">Explore more projects</a></p>
+                <h2>Technical Notes</h2>
             </div>
             <!--Alchemist's Ascension Quests-->
             <button type="button" class="collapsible" id="article-toggle-1" aria-expanded="false" aria-controls="article-1">
